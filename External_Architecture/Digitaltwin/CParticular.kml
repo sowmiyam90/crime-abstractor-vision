@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Coimbature</name>
+	<gx:CascadingStyle kml:id="__managed_style_2F6511D758313CF12F7C">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_16DB5FF875313CF12F7C">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_07CD6B63FB313CF12F7C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_16DB5FF875313CF12F7C</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_2F6511D758313CF12F7C</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="079D3EA7BE313CF12F7B">
+		<name>Uncover</name>
+		<LookAt>
+			<longitude>76.9534218970374</longitude>
+			<latitude>11.02732769163894</latitude>
+			<altitude>451.8482322048809</altitude>
+			<heading>-10.8063141213561</heading>
+			<tilt>44.99871479163406</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>411.0404472443042</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07CD6B63FB313CF12F7C</styleUrl>
+		<LineString>
+			<coordinates>
+				76.95333388896697,11.02638465012918,0 76.95311801155988,11.02849535617187,0 76.95459660444743,11.02841021364187,0 76.95342079163848,11.02638372182283,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="03C89917C8313CF29390">
+		<name>Main</name>
+		<LookAt>
+			<longitude>76.95341675384519</longitude>
+			<latitude>11.02732652428599</latitude>
+			<altitude>451.8704727128486</altitude>
+			<heading>-10.80631510519708</heading>
+			<tilt>44.9987145914294</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>411.0089720643737</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07CD6B63FB313CF12F7C</styleUrl>
+		<Point>
+			<coordinates>76.95363226286671,11.02762268514714,451.8803369172641</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B0FEF1A61313CF3B166">
+		<name>654.88mm</name>
+		<LookAt>
+			<longitude>76.95306168048901</longitude>
+			<latitude>11.02737906203666</latitude>
+			<altitude>453.5892867401209</altitude>
+			<heading>-10.80639017985674</heading>
+			<tilt>44.99841732935542</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>364.2570423765937</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07CD6B63FB313CF12F7C</styleUrl>
+		<Point>
+			<coordinates>76.95385639365665,11.02714227771174,452.5271490726757</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>

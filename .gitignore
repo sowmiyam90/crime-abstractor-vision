@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.env
+.env.*
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Packaging & Compiled Binaries (excludes >100 MB executables/archives)
+build/
+dist/
+.buildozer/
+bin/
+*.exe
+*.pkg
+*.pyz
+*.apk
+*.aab
+External_Architecture/AppCef/build/
+External_Architecture/AppCef/App/build/
+External_Architecture/AppCef/App/dist/
+
+# Large ML / DL Model Blobs & Checkpoints (GitHub 100 MB limit)
+*.h5
+*.pb
+*.weights
+*.ckpt
+*.safetensors
+*.tflite
+*.joblib
+External_Architecture/saved_model/
+External_Architecture/mod.h5/
+
+# Large Datasets & External Training Corpora
+External_Architecture/dataset/
+External_Architecture/Sohas_weapon-Detection/
+External_Architecture/Gun/
+External_Architecture/MASK/
+External_Architecture/Padded_imgs/
+External_Architecture/Weapontest and train/
+External_Architecture/Yolo/images/
+
+# Generated Media, Scratch Files & Video Captures
+Core/scratch_test_*.jpg
+External_Architecture/saved_images/
+External_Architecture/saved_videos/
+*.mp4
+*.avi
+*.mov
+
+# Optional: uncomment if you want to exclude personal/test portrait photos
+# Photo/Sir and mam/
+# Core/Saved_images/Sir and mam/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# IDEs & Editors
+.vscode/
+.vs/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.log
+
+# Secrets & Keys
+*.key
+*.pem
+secrets.*
+
+# OS Generated
+.DS_Store
+Thumbs.db
+desktop.ini
+.aider*

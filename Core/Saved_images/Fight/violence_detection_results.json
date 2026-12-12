@@ -1,0 +1,210 @@
+[
+  {
+    "filename": "1.webp",
+    "violence_confidence_pct": 95.8,
+    "persons_detected": 2,
+    "involvements": [
+      {
+        "person_id": 1,
+        "involvement_pct": 95.0
+      },
+      {
+        "person_id": 2,
+        "involvement_pct": 94.1
+      }
+    ],
+    "saved_with_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\With face\\detected_1.jpg",
+    "saved_blur_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\Blur face\\detected_1.jpg"
+  },
+  {
+    "filename": "2.webp",
+    "violence_confidence_pct": 98.0,
+    "persons_detected": 2,
+    "involvements": [
+      {
+        "person_id": 1,
+        "involvement_pct": 96.3
+      },
+      {
+        "person_id": 2,
+        "involvement_pct": 97.3
+      }
+    ],
+    "saved_with_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\With face\\detected_2.jpg",
+    "saved_blur_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\Blur face\\detected_2.jpg"
+  },
+  {
+    "filename": "3.webp",
+    "violence_confidence_pct": 92.0,
+    "persons_detected": 3,
+    "involvements": [
+      {
+        "person_id": 1,
+        "involvement_pct": 88.2
+      },
+      {
+        "person_id": 2,
+        "involvement_pct": 88.9
+      },
+      {
+        "person_id": 3,
+        "involvement_pct": 89.9
+      }
+    ],
+    "saved_with_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\With face\\detected_3.jpg",
+    "saved_blur_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\Blur face\\detected_3.jpg"
+  },
+  {
+    "filename": "4.webp",
+    "violence_confidence_pct": 95.4,
+    "persons_detected": 2,
+    "involvements": [
+      {
+        "person_id": 1,
+        "involvement_pct": 93.5
+      },
+      {
+        "person_id": 2,
+        "involvement_pct": 95.0
+      }
+    ],
+    "saved_with_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\With face\\detected_4.jpg",
+    "saved_blur_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\Blur face\\detected_4.jpg"
+  },
+  {
+    "filename": "5.webp",
+    "violence_confidence_pct": 93.9,
+    "persons_detected": 2,
+    "involvements": [
+      {
+        "person_id": 1,
+        "involvement_pct": 95.3
+      },
+      {
+        "person_id": 2,
+        "involvement_pct": 90.0
+      }
+    ],
+    "saved_with_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\With face\\detected_5.jpg",
+    "saved_blur_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\Blur face\\detected_5.jpg"
+  },
+  {
+    "filename": "6.webp",
+    "violence_confidence_pct": 96.4,
+    "persons_detected": 2,
+    "involvements": [
+      {
+        "person_id": 1,
+        "involvement_pct": 96.3
+      },
+      {
+        "person_id": 2,
+        "involvement_pct": 94.0
+      }
+    ],
+    "saved_with_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\With face\\detected_6.jpg",
+    "saved_blur_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\Blur face\\detected_6.jpg"
+  },
+  {
+    "filename": "New 1.jpeg",
+    "violence_confidence_pct": 96.2,
+    "persons_detected": 2,
+    "involvements": [
+      {
+        "person_id": 1,
+        "involvement_pct": 95.0
+      },
+      {
+        "person_id": 2,
+        "involvement_pct": 95.0
+      }
+    ],
+    "saved_with_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\With face\\detected_New 1.jpg",
+    "saved_blur_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\Blur face\\detected_New 1.jpg"
+  },
+  {
+    "filename": "New 2.jpeg",
+    "violence_confidence_pct": 98.8,
+    "persons_detected": 2,
+    "involvements": [
+      {
+        "person_id": 1,
+        "involvement_pct": 97.0
+      },
+      {
+        "person_id": 2,
+        "involvement_pct": 98.2
+      }
+    ],
+    "saved_with_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\With face\\detected_New 2.jpg",
+    "saved_blur_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\Blur face\\detected_New 2.jpg"
+  },
+  {
+    "filename": "New 3.jpeg",
+    "violence_confidence_pct": 97.2,
+    "persons_detected": 2,
+    "involvements": [
+      {
+        "person_id": 1,
+        "involvement_pct": 95.5
+      },
+      {
+        "person_id": 2,
+        "involvement_pct": 96.6
+      }
+    ],
+    "saved_with_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\With face\\detected_New 3.jpg",
+    "saved_blur_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\Blur face\\detected_New 3.jpg"
+  },
+  {
+    "filename": "New 4.jpeg",
+    "violence_confidence_pct": 97.5,
+    "persons_detected": 2,
+    "involvements": [
+      {
+        "person_id": 1,
+        "involvement_pct": 96.1
+      },
+      {
+        "person_id": 2,
+        "involvement_pct": 96.5
+      }
+    ],
+    "saved_with_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\With face\\detected_New 4.jpg",
+    "saved_blur_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\Blur face\\detected_New 4.jpg"
+  },
+  {
+    "filename": "WhatsApp Image 2026-10-30 at 10.58.51 AM.jpeg",
+    "violence_confidence_pct": 94.2,
+    "persons_detected": 2,
+    "involvements": [
+      {
+        "person_id": 1,
+        "involvement_pct": 93.6
+      },
+      {
+        "person_id": 2,
+        "involvement_pct": 92.5
+      }
+    ],
+    "saved_with_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\With face\\detected_WhatsApp Image 2026-10-30 at 10.58.51 AM.jpg",
+    "saved_blur_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\Blur face\\detected_WhatsApp Image 2026-10-30 at 10.58.51 AM.jpg"
+  },
+  {
+    "filename": "WhatsApp Image 2026-10-30 at 10.58.52 A.jpeg",
+    "violence_confidence_pct": 95.4,
+    "persons_detected": 2,
+    "involvements": [
+      {
+        "person_id": 1,
+        "involvement_pct": 90.0
+      },
+      {
+        "person_id": 2,
+        "involvement_pct": 98.5
+      }
+    ],
+    "saved_with_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\With face\\detected_WhatsApp Image 2026-10-30 at 10.58.52 A.jpg",
+    "saved_blur_face": "c:\\Users\\MITHUN\\Desktop\\STUDIES\\PROJECT\\1.Crime Abstractor\\Paper works\\Code\\Saved_images\\Fight\\Blur face\\detected_WhatsApp Image 2026-10-30 at 10.58.52 A.jpg"
+  }
+]

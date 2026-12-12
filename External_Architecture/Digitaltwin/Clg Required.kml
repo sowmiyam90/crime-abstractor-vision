@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>SECE</name>
+	<gx:CascadingStyle kml:id="__managed_style_222042339031400A6D2D">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1A28BE15FD31400A6D2D">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0086A9220231400A6D2D">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1A28BE15FD31400A6D2D</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_222042339031400A6D2D</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0735F5965831400A6D2C">
+		<name>SECE</name>
+		<LookAt>
+			<longitude>77.06076362552399</longitude>
+			<latitude>10.82546576522155</latitude>
+			<altitude>343.1615798709822</altitude>
+			<heading>28.64823800071983</heading>
+			<tilt>23.53789308669765</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1538.333797404485</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0086A9220231400A6D2D</styleUrl>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						77.05900360379293,10.8278674786493,0 77.05861852313198,10.82772723233879,0 77.05937036030296,10.82484235600563,0 77.06192809378017,10.82572218447824,0 77.06146626095222,10.82770922851984,0 77.06188835430925,10.82805792512787,0 77.06172325781637,10.82899891999711,0 77.0590709418689,10.82906785310867,0 77.05900360379293,10.8278674786493,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+	</Placemark>
+	<Placemark id="01EB3996A931400AF92D">
+		<name>Collage</name>
+		<LookAt>
+			<longitude>77.06076362552399</longitude>
+			<latitude>10.82546576522155</latitude>
+			<altitude>343.1615798709822</altitude>
+			<heading>28.64823800071983</heading>
+			<tilt>23.53789308669765</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1538.333797404485</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0086A9220231400A6D2D</styleUrl>
+		<Point>
+			<coordinates>77.06033783226781,10.82715867117125,345.0235347688288</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>

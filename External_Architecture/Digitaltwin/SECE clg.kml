@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Untitled</name>
+	<gx:CascadingStyle kml:id="__managed_style_105AA4483E313CD96A66">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_027815511D313CD96A67">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_06E575B61C313CD96A66">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_105AA4483E313CD96A66</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_027815511D313CD96A67</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0BA65D91C5313CD96A66">
+		<name>Start</name>
+		<LookAt>
+			<longitude>77.05883504849908</longitude>
+			<latitude>10.82730395860531</latitude>
+			<altitude>354.734199830935</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>592.2927508776048</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_06E575B61C313CD96A66</styleUrl>
+		<Point>
+			<coordinates>77.05862068714215,10.82772887719943,359.2878114495884</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="000A22851B313CDABB70">
+		<name>End</name>
+		<LookAt>
+			<longitude>77.05939466786128</longitude>
+			<latitude>10.82656157731739</latitude>
+			<altitude>355.4931524269675</altitude>
+			<heading>6.22989373574917</heading>
+			<tilt>52.80375829069444</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>770.0929365070625</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_06E575B61C313CD96A66</styleUrl>
+		<Point>
+			<coordinates>77.06197481697609,10.82584378699465,351.2605772613832</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>

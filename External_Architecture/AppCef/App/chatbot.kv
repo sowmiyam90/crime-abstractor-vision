@@ -1,0 +1,77 @@
+<ChatBotApp>:
+    BoxLayout:
+        orientation: 'vertical'
+        
+        ScrollView:
+            BoxLayout:
+                id: messages_layout
+                orientation: 'vertical'
+                size_hint_y: None
+                height: self.minimum_height
+                padding: 10
+                spacing: 10
+
+        BoxLayout:
+            size_hint_y: None
+            height: 50
+            spacing: 10
+            padding: 10
+            TextInput:
+                id: user_input
+                hint_text: 'Type your message here...'
+                multiline: False
+                size_hint_x: 0.8
+                font_size: 16
+                padding: [10, 10, 10, 10]
+            Button:
+                text: 'Send'
+                size_hint_x: 0.2
+                on_press: app.send_message(self)
+
+<Label>:
+    font_size: 16
+    halign: 'left'
+    valign: 'middle'
+    padding: [10, 10]
+    size_hint_y: None
+    height: self.texture_size[1] + 20
+    canvas.before:
+        Color:
+            rgba: (0.9, 0.9, 0.9, 1) if self.text.startswith('You:') else (0.7, 0.7, 0.7, 1)
+        RoundedRectangle:
+            pos: self.pos
+            size: self.size
+            radius: [10,]
+
+<TextInput>:
+    background_color: (1, 1, 1, 1)
+    foreground_color: (0, 0, 0, 1)
+    cursor_color: (0, 0, 0, 1)
+    size_hint_y: None
+    height: 40
+    padding: [10, 10, 10, 10]
+    background_active: ''
+    background_normal: ''
+    canvas.before:
+        Color:
+            rgba: (0.95, 0.95, 0.95, 1)
+        RoundedRectangle:
+            pos: self.pos
+            size: self.size
+            radius: [10,]
+
+<Button>:
+    background_normal: ''
+    background_color: (0.1, 0.6, 0.9, 1)
+    color: (1, 1, 1, 1)
+    font_size: 16
+    size_hint_y: None
+    height: 40
+    padding: [10, 10, 10, 10]
+    canvas.before:
+        Color:
+            rgba: (0.1, 0.6, 0.9, 1)
+        RoundedRectangle:
+            pos: self.pos
+            size: self.size
+            radius: [10,]
