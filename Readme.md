@@ -10,10 +10,9 @@
 3. [Core Computer Vision Pipelines (`Core/`)](#3-core-computer-vision-pipelines-core)
    - [3.1 Fight & Violence Detection Pipeline (`detect_fight_violence.py`)](#31-fight--violence-detection-pipeline-coredetect_fight_violencepy)
    - [3.2 Human & Face Landmark Detection Pipeline (`detect_human_face.py`)](#32-human--face-landmark-detection-pipeline-coredetect_human_facepy)
-4. [External Architecture & R&D Modules (`External_Architecture/`)](#4-external-architecture--rd-modules-external_architecture)
-5. [Installation & Environment Setup](#5-installation--environment-setup)
-6. [Configuration & Environment Variables](#6-configuration--environment-variables)
-7. [Repository Hygiene & Security Notes](#7-repository-hygiene--security-notes)
+4. [Installation & Environment Setup](#4-installation--environment-setup)
+5. [Configuration & Environment Variables](#5-configuration--environment-variables)
+6. [Repository Hygiene & Security Notes](#6-repository-hygiene--security-notes)
 
 ---
 
@@ -157,23 +156,6 @@ python detect_fight_violence.py --input "..\Photo\fight" --output ".\Saved_image
 }
 ```
 
-#### Quantitative Results (`Core/Saved_images/Fight/violence_detection_summary.csv`)
-
-| Image Filename | Violence Conf. % | Persons | Person 1 Involvement | Person 2 Involvement |
-|---|:---:|:---:|:---:|:---:|
-| `1.webp` | **95.8%** | 2 | 95.0% | 94.1% |
-| `2.webp` | **98.0%** | 2 | 96.3% | 97.3% |
-| `3.webp` | **92.0%** | 3 | 88.2% | 88.9% |
-| `4.webp` | **95.4%** | 2 | 93.5% | 95.0% |
-| `5.webp` | **93.9%** | 2 | 95.3% | 90.0% |
-| `6.webp` | **96.4%** | 2 | 96.3% | 94.0% |
-| `New 1.jpeg` | **96.2%** | 2 | 95.0% | 95.0% |
-| `New 2.jpeg` | **98.8%** | 2 | 97.0% | 98.2% |
-| `New 3.jpeg` | **97.2%** | 2 | 95.5% | 96.6% |
-| `New 4.jpeg` | **97.5%** | 2 | 96.1% | 96.5% |
-| `WhatsApp Image 2026-10-30 at 10.58.51 AM.jpeg` | **94.2%** | 2 | 93.6% | 92.5% |
-| `WhatsApp Image 2026-10-30 at 10.58.52 A.jpeg` | **95.4%** | 2 | 90.0% | 98.5% |
-
 ---
 
 ### 3.2 Human & Face Landmark Detection Pipeline (`Core/detect_human_face.py`)
@@ -238,37 +220,9 @@ python detect_human_face.py --input "..\Photo\Sir and mam" --output ".\Saved_ima
 }
 ```
 
-#### Quantitative Results (`Core/Saved_images/Sir and mam/detection_summary.csv`)
-
-| Image Filename | Human Conf. % | Face Conf. % | Faces Detected |
-|---|:---:|:---:|:---:|
-| `WhatsApp Image 2026-10-3.jpeg` | 95.60% | 90.18% | 1 |
-| `WhatsApp Image 2026-10-30 at 10.26.30 AM.jpeg` | 93.48% | 92.99% | 1 |
-| `WhatsApp Image 2026-10-30 at 10.26.31 A.jpeg` | 94.79% | 90.05% | 1 |
-| `WhatsApp Image 2026-10-30 at 10.26.31 AM.jpeg` | 94.58% | 90.64% | 1 |
-| `WhatsApp Image 2026-10-30 at 10.26.38 .jpeg` | 95.51% | 87.10% | 1 |
-| `WhatsApp Image 2026-10-30 at 10.26.38 A.jpeg` | 96.25% | 85.52% | 1 |
-| `WhatsApp Image 2026-10-30 at 10.26.38 AM.jpeg` | 95.24% | 91.14% | 1 |
-| `WhatsApp Image 2026-10-30 at 10.26.4.jpeg` | 95.08% | 91.34% | 1 |
-
 ---
 
-## 4. External Architecture & R&D Modules (`External_Architecture/`)
-
-The `External_Architecture/` directory contains the broader R&D prototypes, training notebooks, emergency-response apps, and campus spatial models that complement the `Core/` pipelines.
-
-| Component | Files | Purpose & Technical Details |
-|---|---|---|
-| **Weapon Detection & Model Training** | `dataset.yaml`, `1.FinalModel.ipynb`, `1.FinalModel-MITHUN.ipynb`, `Weapen objectdetection.ipynb`, `Accurate model.ipynb`, `Complete model.ipynb`, `FullModel.ipynb`, `objdetect.ipynb`, `onlytest.ipynb`, `Yolo/yolov3_t.cfg` | Trains and evaluates custom object detection models for 2 weapon classes (`0: Knife`, `1: Handgun`; `dataset.yaml` references 4,000 train / 156 val images), plus crime-risk scoring and Twilio SMS alert triggers. |
-| **Crime Data Analytics** | `01_District_wise_crimes.csv`, `Crimevisualisation.ipynb`, `ML Model.ipynb` | Exploratory visualization and ML modeling on district-wise crime statistics. |
-| **Critical Helper AI** | `Critical_Chatbot.py`, `CriticalHelper.ipynb` | Streamlit web assistant (`st.set_page_config(page_title="Critical Helper AI")`) powered by Google Gemini with helper tools for Wikipedia summaries, OpenWeatherMap lookups, and random facts. |
-| **Webcam Face & Video Capture** | `FaceRecoM.py`, `FaceRecoV.py` | OpenCV Haar-cascade (`haarcascade_frontalface_default.xml`) real-time webcam prototypes: `FaceRecoM.py` saves detected frames every 20 frames to `saved_images/`; `FaceRecoV.py` writes `saved_videos/saved_video.mp4` (`XVID`, `20.0 FPS`, `640x480`). |
-| **Mobile / Desktop SOS & Chatbot Prototypes** | `AppCef/App/SOS.py`, `AppCef/App/SOSApp.py`, `AppCef/App/Chatbot.py`, `AppCef/App/chatbot.kv`, `AppCef/SOS/`, `AppCef/Custom Chatbot/`, `AppCef/buildozer.spec` | Kivy-based mobile/desktop UI (`360x640`) featuring login/menu screens, an emergency SOS SMS sender powered by Twilio, and an interactive chatbot interface. |
-| **Digital Twin & Network Simulation** | `Digitaltwin/*.kml` (`SECE clg.kml`, `Coimbaturearea.kml`, etc.), `Packet tracer.pkt` | Geospatial KML boundary overlays for campus/regional digital twin mapping and a Cisco Packet Tracer simulation file. |
-
----
-
-## 5. Installation & Environment Setup
+## 4. Installation & Environment Setup
 
 ### Prerequisites
 - **Python 3.9+** (recommended: virtual environment via `venv` or Conda)
@@ -314,7 +268,7 @@ streamlit run Critical_Chatbot.py
 
 ---
 
-## 6. Configuration & Environment Variables
+## 5. Configuration & Environment Variables
 
 External API and messaging integrations read credentials from environment variables instead of hardcoded values:
 
@@ -335,7 +289,7 @@ $env:OPENWEATHER_API_KEY = "your_openweather_api_key"
 
 ---
 
-## 7. Repository Hygiene & Security Notes
+## 6. Repository Hygiene & Security Notes
 
 - **GitHub 100 MB File Limit Protection**: `.gitignore` excludes compiled desktop/mobile builds (`*.exe`, `*.pkg`, `*.pyz`, `*.apk`, `AppCef/.../build/`, `AppCef/.../dist/`), heavy model graphs/weights (`*.h5`, `*.pb`, `*.weights`, `saved_model/`, `mod.h5/`), and external training datasets (`dataset/`, `Gun/`, `MASK/`, `Sohas_weapon-Detection/`, `Weapontest and train/`, `Yolo/images/`).
 - **Local Weights Retained in `Core/`**: Lightweight inference models (`yolov8n-pose.pt` — 6.52 MB, `yolov8n.pt` — 6.25 MB, `face_detection_yunet_2023mar.onnx`) are included directly in `Core/` for out-of-the-box execution.
